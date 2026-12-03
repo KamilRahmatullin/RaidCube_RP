@@ -1,0 +1,634 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/chat/global_chat.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua330"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/chat/local_chat.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua331"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/player.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua300"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/raider.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua301"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/amber.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua302"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/angel.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua303"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/astral.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua304"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/aurora.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua305"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/cosmos.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua306"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/nebula.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua307"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/vortex.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua308"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/void.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua309"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/legend.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua30a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/overlord.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua30b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/dominator.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua30c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/rabbit.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua30d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/halloween.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua30e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/leto.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua310"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/youtube.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua311"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/youtubeplus.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua312"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/tiktok.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua313"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/tiktokplus.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua314"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/helper.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua315"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/moder.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua316"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/stmoder.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua317"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/mlmoder.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua318"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/glmoder.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua319"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/jradmin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/admin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/admin_pink.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/dadmin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/mediaadmin.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/developer.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua31f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/owner.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua320"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/royalty.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua321"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/donate/zima.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ua322"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/board/sidebar_start.png",
+      "ascent": 7,
+      "height": 32,
+      "chars": [
+        "\ua362"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/board/sidebar_end.png",
+      "ascent": 7,
+      "height": 32,
+      "chars": [
+        "\ua363"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/logo/zagruzka.png",
+      "ascent": 21,
+      "height": 48,
+      "chars": [
+        "\ua364"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/ded_moroz.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua380"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/elka.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua381"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/girlyanda.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua382"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/kakao.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua383"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/kolokolchik.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua384"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/konfeta.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua385"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/ledenec.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua386"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/mandarin.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua387"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/nosok.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua388"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/olen.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua389"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/pingvin.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/podarok.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/pryanik.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/salyut.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/shapka.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/shar.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua38f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/snegovik.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua390"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/snezhinka.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua391"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/svecha.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua392"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/varezhka.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua393"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/newyear/zvezda.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ua394"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/coins.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua350"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/deaths.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua351"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/exp.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua352"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/kills.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua353"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/level.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua354"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/raids.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua355"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/stats/time.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua356"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/voice/voice_green.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua340"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/voice/voice_red.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua341"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/voice/voice_white.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ua342"
+      ]
+    }
+  ]
+}

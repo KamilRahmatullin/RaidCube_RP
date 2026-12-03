@@ -1,0 +1,110 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/netherite_pickaxe"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/am_emerald_emerald_pickaxe"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/am_legendary_legendary_pickaxe"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_adventurer_pickaxe"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_ancient_pickaxe"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_crab_pickaxe"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_cyber_pickaxe"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_ice_pickaxe"
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_moon_pickaxe"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_nebula_pickaxe"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_pumpkin_pickaxe"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_red_gem_pickaxe"
+        }
+      },
+      {
+        "threshold": 12,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_robot_pickaxe"
+        }
+      },
+      {
+        "threshold": 13,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_stardust_pickaxe"
+        }
+      },
+      {
+        "threshold": 14,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/custom/rm_storm_pickaxe"
+        }
+      }
+    ]
+  }
+}

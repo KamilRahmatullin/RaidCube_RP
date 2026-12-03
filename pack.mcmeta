@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "description": "§6§lRaidCube §8| §7mc.raidcube.pw",
+    "supported_formats": {
+      "min_inclusive": 6,
+      "max_inclusive": 999
+    },
+    "min_format": 6,
+    "max_format": 999
+  }
+}
