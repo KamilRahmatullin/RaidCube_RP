@@ -629,6 +629,111 @@
       "chars": [
         "\ua342"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/pocket_lag.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue620"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/loot_bite.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue621"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/creeper_slippers.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue622"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/potato_404.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue623"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/sleepless_mine.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue624"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/missed_hitbox.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue625"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/quiet_bang.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue626"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/pickaxe_trial.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue627"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/chunk_hole.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue628"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/toothed_chest.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue629"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/bedrock_bite.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue62a"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/loot_tax.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue62b"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/wipe_echo.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue62c"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/nether_ping.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue62d"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/titles/last_bug.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\ue62e"]
     }
   ]
 }
