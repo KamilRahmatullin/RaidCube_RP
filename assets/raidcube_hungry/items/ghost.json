@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "raidcube_hungry:item/ghost"
+    "model": "raidcube_hungry:item/ghost",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 11899903
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "raidcube_hungry:item/resilience"
+    "layer0": "minecraft:item/totem_of_undying"
   }
 }

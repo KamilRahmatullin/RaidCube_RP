@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "raidcube_hungry:item/hydra"
+    "model": "raidcube_hungry:item/hydra",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 7929687
+      }
+    ]
   }
 }

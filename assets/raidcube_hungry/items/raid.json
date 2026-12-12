@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "raidcube_hungry:item/raid",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5348607
+      }
+    ]
+  }
+}

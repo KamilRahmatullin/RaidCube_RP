@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "raidcube_hungry:item/strength"
+    "model": "raidcube_hungry:item/strength",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16732491
+      }
+    ]
   }
 }

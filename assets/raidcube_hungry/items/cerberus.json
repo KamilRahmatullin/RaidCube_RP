@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "raidcube_hungry:item/cerberus",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16750631
+      }
+    ]
+  }
+}
