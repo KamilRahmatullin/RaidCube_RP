@@ -605,6 +605,33 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:raidcube/stats/snowflakes.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "ꍗ"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/cosmetic_prefixes/lsd.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "ꍰ"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/cosmetic_prefixes/tix_master.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "ꍱ"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:raidcube/voice/voice_green.png",
       "ascent": 8,
       "height": 9,
