@@ -1,0 +1,37 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf808": -8
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "raidcube:font/upgrader_main.png",
+      "ascent": 13,
+      "height": 131,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "raidcube:font/upgrader_targets.png",
+      "ascent": 13,
+      "height": 131,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "raidcube:font/upgrader_history.png",
+      "ascent": 13,
+      "height": 131,
+      "chars": [
+        "\ue102"
+      ]
+    }
+  ]
+}

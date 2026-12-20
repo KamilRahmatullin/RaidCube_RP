@@ -1,0 +1,1 @@
+{"textures":{"t":"raidcube:item/upgrader/wheel_lose_half","particle":"raidcube:item/upgrader/wheel_lose_half"},"gui_light":"front","elements":[{"from":[-8.0,-8.0,6.6],"to":[24.0,24.0,6.6],"shade":false,"faces":{"south":{"uv":[0,0,16,16],"texture":"#t"}}}],"display":{"gui":{"rotation":[0,0,0],"translation":[0,0,0],"scale":[2.75,2.75,2.75]}}}

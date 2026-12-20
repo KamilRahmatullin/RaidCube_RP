@@ -1,0 +1,1 @@
+{"textures":{"t":"raidcube:item/upgrader/text/chance_43","particle":"raidcube:item/upgrader/text/chance_43"},"gui_light":"front","elements":[{"from":[-3.6364,3.6364,7.5],"to":[19.6364,12.3636,7.5],"shade":false,"faces":{"south":{"uv":[0,0,16,16],"texture":"#t"}}}],"display":{"gui":{"rotation":[0,0,0],"translation":[0,0,0],"scale":[2.75,2.75,2.75]}}}
