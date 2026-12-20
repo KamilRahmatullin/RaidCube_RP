@@ -30,3 +30,7 @@ Use white U+E910, the bitmap and the title offset in sequence, then the dark tit
 | layout | U+E91A | U+E92A | 3 |
 | chest | U+E91B | U+E92B | 3 |
 | killmsg | U+E91C | U+E92C | 5 |
+
+## Collection (v1.0.10)
+
+My Cosmetics uses U+E91D with U+E92D after it. The collection button occupies slot 40 in the home menu. The Mini Santa item model is raidcube:companions/santa.

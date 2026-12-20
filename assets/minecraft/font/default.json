@@ -15,7 +15,8 @@
         "\ue929": -127,
         "\ue92a": -145,
         "\ue92b": -145,
-        "\ue92c": -153
+        "\ue92c": -153,
+        "\ue92d": -127
       }
     },
     {
@@ -124,6 +125,15 @@
       "height": 113,
       "chars": [
         "\ue91c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/mine.png",
+      "height": 113,
+      "ascent": 13,
+      "chars": [
+        "\ue91d"
       ]
     },
     {
