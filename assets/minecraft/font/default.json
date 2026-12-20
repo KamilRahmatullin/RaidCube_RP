@@ -1,6 +1,132 @@
 {
   "providers": [
     {
+      "type": "space",
+      "advances": {
+        "\ue910": -8,
+        "\ue921": -116,
+        "\ue922": -168,
+        "\ue923": -151,
+        "\ue924": -105,
+        "\ue925": -133,
+        "\ue926": -121,
+        "\ue927": -124,
+        "\ue928": -110,
+        "\ue929": -127,
+        "\ue92a": -145,
+        "\ue92b": -145,
+        "\ue92c": -153
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/home.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue911"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/catalog.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue912"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/confirm.png",
+      "ascent": 13,
+      "height": 77,
+      "chars": [
+        "\ue913"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/raider.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue914"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/skins.png",
+      "ascent": 13,
+      "height": 95,
+      "chars": [
+        "\ue915"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/skin_list.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue916"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/traps.png",
+      "ascent": 13,
+      "height": 95,
+      "chars": [
+        "\ue917"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/pets.png",
+      "ascent": 13,
+      "height": 77,
+      "chars": [
+        "\ue918"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/flight.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue919"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/layout.png",
+      "ascent": 13,
+      "height": 77,
+      "chars": [
+        "\ue91a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/chest.png",
+      "ascent": 13,
+      "height": 77,
+      "chars": [
+        "\ue91b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/killmsg.png",
+      "ascent": 13,
+      "height": 113,
+      "chars": [
+        "\ue91c"
+      ]
+    },
+    {
       "type": "bitmap",
       "file": "minecraft:raidcube/chat/global_chat.png",
       "ascent": 7,
@@ -609,7 +735,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        "ꍗ"
+        "\ua357"
       ]
     },
     {
@@ -618,7 +744,7 @@
       "ascent": 7,
       "height": 9,
       "chars": [
-        "ꍰ"
+        "\ua370"
       ]
     },
     {
@@ -627,7 +753,7 @@
       "ascent": 7,
       "height": 9,
       "chars": [
-        "ꍱ"
+        "\ua371"
       ]
     },
     {
