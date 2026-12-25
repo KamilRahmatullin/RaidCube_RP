@@ -1,12 +1,1 @@
-{
-  "pack": {
-    "pack_format": 46,
-    "description": "§6§lRaidCube §8| §7mc.raidcube.pw",
-    "supported_formats": {
-      "min_inclusive": 6,
-      "max_inclusive": 999
-    },
-    "min_format": 6,
-    "max_format": 999
-  }
-}
+{"pack":{"pack_format":46,"description":"§6§lRaidCube §8| §7mc.raidcube.pw","supported_formats":{"min_inclusive":6,"max_inclusive":999},"min_format":6,"max_format":999},"overlays":{"entries":[{"directory":"ov_raidcube_hat_camera_46_55","formats":{"min_inclusive":46,"max_inclusive":55},"min_format":46,"max_format":55},{"directory":"ov_raidcube_hat_camera_56_64","formats":{"min_inclusive":56,"max_inclusive":64},"min_format":56,"max_format":64},{"directory":"ov_raidcube_hat_camera_65_83","formats":{"min_inclusive":65,"max_inclusive":83},"min_format":65,"max_format":83},{"directory":"ov_raidcube_hat_camera_84_87","formats":{"min_inclusive":84,"max_inclusive":87},"min_format":84,"max_format":87},{"directory":"ov_raidcube_hat_camera_88_88","formats":{"min_inclusive":88,"max_inclusive":88},"min_format":88,"max_format":88},{"directory":"ov_raidcube_hat_camera_97_97","formats":{"min_inclusive":97,"max_inclusive":97},"min_format":97,"max_format":97}]}}
