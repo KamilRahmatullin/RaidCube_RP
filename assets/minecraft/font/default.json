@@ -86,7 +86,7 @@
       "type": "bitmap",
       "file": "minecraft:raidcube/menus/pets.png",
       "ascent": 13,
-      "height": 77,
+      "height": 95,
       "chars": [
         "\ue918"
       ]
@@ -791,6 +791,15 @@
       "height": 9,
       "chars": [
         "\ua342"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:raidcube/menus/trap_schematics.png",
+      "ascent": 13,
+      "height": 95,
+      "chars": [
+        "\ue91e"
       ]
     }
   ]
